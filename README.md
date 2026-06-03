@@ -1,2 +1,4 @@
 # WebResumeAngelAstorga
-Web page for my resume ( or Curriculum Vitae )
+Pagina Web para mi curriculum
+Describo mis proyectos, mis habilidades y educacion.
+Hecho con html y css.
